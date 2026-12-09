@@ -1,5 +1,6 @@
 <?php
    class milinkedlist{
-     private $id = array();
+     private $id;
+     private $linkedlist = array();
    }
 ?>
