@@ -3,7 +3,11 @@
      private $linkedlist = array();
 
      public function create($data){
-        // insert code to create linked list here
+        if(sizeof($this->linkedlist)<1){
+           // if empty
+        }else{
+           // if not empty
+        }
      }
       
    }
