@@ -3,6 +3,7 @@
      private $linkedlist = array();
 
      public function create($data){
+        // code below containt bad smell possibility
         if(sizeof($this->linkedlist)<1){
            $this->linkedlist = array(sizeof($this->linkedlist)+1, array(sizeof($this->linkedlist), $data, null));
         }else{
