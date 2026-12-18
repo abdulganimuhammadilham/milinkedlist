@@ -6,7 +6,7 @@
         if(sizeof($this->linkedlist)<1){
            // if empty
         }else{
-           // your next linkedlist when your linked list not empty
+           // if not empty
      }
       
    }
