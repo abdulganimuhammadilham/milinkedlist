@@ -6,7 +6,7 @@
         if(sizeof($this->linkedlist)<1){
            $this->linkedlist = array(sizeof($this->linkedlist)+1, array(sizeof($this->linkedlist), $data, null));  
         }else{
-           // if not empty
+           // your next linkedlist when your linked list not empty
         }
      }
       
